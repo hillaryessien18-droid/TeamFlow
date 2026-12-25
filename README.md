@@ -1,5 +1,11 @@
 # TeamFlow
 
+[![CI](https://github.com/hillaryessien18-droid/TeamFlow/actions/workflows/ci.yml/badge.svg)](https://github.com/hillaryessien18-droid/TeamFlow/actions/workflows/ci.yml)
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Django](https://img.shields.io/badge/Django-REST-092E20?logo=django&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 A full-stack project management platform where users create organizations, manage projects on Kanban boards, assign tasks, and collaborate with teammates under role-based permissions.
 
 ## Overview
@@ -14,8 +20,10 @@ Small teams often juggle tasks across chat threads, spreadsheets and sticky note
 
 ## Live Demo
 
-- **Frontend (Vercel):** _add your Vercel URL here_
-- **API (Render):** _add your Render URL here_ — interactive docs at `/api/docs/`
+- **Frontend (Vercel):** deployment coming soon
+- **API (Render):** deployment coming soon — interactive docs will be at `/api/docs/`
+
+Until then, run it locally in a few minutes with the steps under [Installation](#installation).
 
 Demo accounts are created by `python manage.py seed_demo` (password `TeamFlow-demo-2026`):
 
@@ -123,8 +131,8 @@ TeamFlow/
 
 1. **Clone the repository.**
    ```bash
-   git clone https://github.com/<your-username>/teamflow.git
-   cd teamflow/backend
+   git clone https://github.com/hillaryessien18-droid/TeamFlow.git
+   cd TeamFlow/backend
    ```
 2. **Create a virtual environment.**
    ```bash
@@ -312,6 +320,13 @@ npm run typecheck   # TypeScript strict mode
 - End-to-end tests (Playwright) and a GitHub Actions CI pipeline.
 - Store refresh tokens in httpOnly cookies to reduce XSS exposure.
 
+## License
+
+Released under the [MIT License](LICENSE).
+
 ## Author
 
-**Hillary Essien**: _add your GitHub profile URL here, e.g. `https://github.com/<your-username>`_
+**Ubong Essien** — Full-stack developer (React · Django · AI), Lagos, Nigeria
+
+- GitHub: [@hillaryessien18-droid](https://github.com/hillaryessien18-droid)
+- Email: hillaryessien18@gmail.com
